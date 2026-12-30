@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "SEARCH_ENDPOINT": "https://YOUR-SEARCH-SERVICE.search.windows.net",
+    "SEARCH_INDEX": "YOUR-INDEX",
+    "SEARCH_KEY": "YOUR-SEARCH-QUERY-KEY",
+    "GEMINI_API_KEY": "YOUR-GEMINI-KEY",
+    "GEMINI_MODEL": "gemini-3.5-flash-lite"
+  }
+}
